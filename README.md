@@ -6,6 +6,9 @@ Budget a bounded log buffer while preserving higher-severity events first. This 
 
 A burst of low-severity messages can consume all available slots. Quantify how much high-severity evidence a bounded buffer would retain. [OpenTelemetry, logs data model](https://opentelemetry.io/docs/specs/otel/logs/data-model/)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-raven](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-raven.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-raven)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-raven** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-raven-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/raven#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-raven-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-raven-starter-0.1.0.zip)
