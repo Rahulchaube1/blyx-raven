@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(raven_batch_header());
+    println!(raven_batch_record("9,17,9,21,21\t17.0\t2.0"));
+    println!(raven_batch_record("9,17,9\t17.0\t2.0"));
+}
